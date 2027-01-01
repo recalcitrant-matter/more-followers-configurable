@@ -1,0 +1,8 @@
+{
+	"name": "more-followers-configurable",
+	"private": true,
+	"license": "MIT",
+	"scripts": {
+		"build": "node build.js"
+	}
+}

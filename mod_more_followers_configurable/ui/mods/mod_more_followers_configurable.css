@@ -1,0 +1,115 @@
+/* All ten followers sit around the fire in two rows, so that everyone can be seen and clicked. Those on the right face left. */
+
+/* Back row, from left to right */
+.world-campfire-screen > .l-main-dialog-container .content img.slot2
+{
+    position: absolute;
+    left: -4.0rem;
+    bottom: 8.6rem;
+    -webkit-transform: scale(0.72, 0.72);
+}
+
+.world-campfire-screen > .l-main-dialog-container .content img.slot0
+{
+    position: absolute;
+    left: 10.8rem;
+    bottom: 13.0rem;
+    -webkit-transform: scale(0.68, 0.68);
+}
+
+.world-campfire-screen > .l-main-dialog-container .content img.slot1
+{
+    position: absolute;
+    left: 25.8rem;
+    bottom: 13.0rem;
+    -webkit-transform: scale(0.68, 0.68);
+}
+
+.world-campfire-screen > .l-main-dialog-container .content img.slot4
+{
+    position: absolute;
+    left: 41.8rem;
+    bottom: 13.0rem;
+    -webkit-transform: scale(-0.68, 0.68);
+}
+
+.world-campfire-screen > .l-main-dialog-container .content img.slot5
+{
+    position: absolute;
+    left: 56.8rem;
+    bottom: 12.0rem;
+    -webkit-transform: scale(-0.68, 0.68);
+}
+
+/* Front row, from left to right */
+.world-campfire-screen > .l-main-dialog-container .content img.slot6
+{
+    position: absolute;
+    left: -3.2rem;
+    bottom: -8.4rem;
+    z-index: 2;
+    -webkit-transform: scale(0.85, 0.85);
+}
+
+.world-campfire-screen > .l-main-dialog-container .content img.slot3
+{
+    position: absolute;
+    left: 18.8rem;
+    bottom: -7.4rem;
+    z-index: 2;
+    -webkit-transform: scale(0.85, 0.85);
+}
+
+.world-campfire-screen > .l-main-dialog-container .content img.slot7
+{
+    position: absolute;
+    left: 40.8rem;
+    bottom: -8.4rem;
+    z-index: 2;
+    -webkit-transform: scale(-0.85, 0.85);
+}
+
+.world-campfire-screen > .l-main-dialog-container .content img.slot8
+{
+    position: absolute;
+    left: 60.8rem;
+    bottom: -7.4rem;
+    z-index: 2;
+    -webkit-transform: scale(-0.85, 0.85);
+}
+
+.world-campfire-screen > .l-main-dialog-container .content img.slot9
+{
+    position: absolute;
+    left: 78.8rem;
+    bottom: -5.4rem;
+    z-index: 2;
+    -webkit-transform: scale(-0.85, 0.85);
+}
+
+/* The window that asks before a follower is fired */
+.world-campfire-screen .dismiss-follower-popup
+{
+    width: 46.0rem;
+    height: 24.0rem;
+    background: url("coui://gfx/ui/skin/popup_background_449x250.png") no-repeat;
+    background-size: 100% 100%;
+}
+
+.world-campfire-screen .dismiss-follower-text
+{
+    padding: 0.4rem 3.0rem 0 3.0rem;
+    line-height: 2.6rem;
+}
+
+/* Refund next to the price in the hire window */
+.world-campfire-screen > .l-hire-dialog-container .content .details-container .row.is-costs-container > .row .costs-label.replace-refund
+{
+    left: 23.0rem;
+}
+
+.world-campfire-screen > .l-hire-dialog-container .content .details-container .row.is-costs-container > .row .l-costs-container.replace-refund
+{
+    left: 31.5rem;
+    width: 12.0rem;
+}
